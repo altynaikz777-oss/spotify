@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black;
+        position: relative;
+      }
+      .top {
+        width: 100%;
+        height: 50px;
+        gap: 20px;
+        background-color: black;
+        display: flex;
+        position: relative;
+        flex-direction: row;
+        align-items: center;
+        position: fixed;
+        z-index: 999;
+        margin-top: -20px;
+      }
+      .spotify,
+      .home {
+        width: 30px;
+        height: 30px;
+        margin-left: 10px;
+      }
+      .input {
+        width: 400px;
+        height: 30px;
+        background-color: rgb(62, 61, 61, 0.5);
+        border-radius: 25px;
+        padding: 5px;
+      }
+      .search {
+        width: 25px;
+        height: 25px;
+        position: absolute;
+        left: 140px;
+        top: 13px;
+        color: white;
+      }
+      .folder {
+        display: flex;
+        width: 30px;
+        height: 30px;
+        margin-left: -70px;
+      }
+      .uznat {
+        padding: 10px;
+        border-radius: 20px;
+      }
+      .download {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+      }
+      .downloadi {
+        width: 20px;
+        height: 20px;
+      }
+      .download p {
+        color: rgb(181, 181, 181);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 15px;
+      }
+      .bell,
+      .group {
+        width: 25px;
+        height: 25px;
+        gap: 10px;
+      }
+
+      .rightm {
+        margin-left: 300px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+      }
+      .round {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background-color: plum;
+        color: black;
+        text-align: center;
+      }
+      .mainl {
+        width: 330px;
+        height: 850px;
+        background-color: rgba(35, 34, 34, 0.8);
+        z-index: 22;
+        border-radius: 15px;
+        margin-top: 20px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+      }
+      .plus {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background-color: rgb(67, 66, 66, 0.5);
+      }
+      .mediateka {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-top: -40px;
+        color: white;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+        position: absolute;
+        top: 60px;
+        font-size: 20px;
+        gap: 50px;
+        margin-left: 30px;
+      }
+      .zoom {
+        width: 15px;
+        height: 15px;
+      }
+      button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .singers {
+        width: 140px;
+        height: 20px;
+        border-radius: 20px;
+        background-color: rgb(129, 129, 129, 0.5);
+        margin-top: 60px;
+        padding: 15px;
+        text-align: center;
+        color: white;
+        position: absolute;
+        top: 25px;
+      }
+      .ispolniteli {
+        margin-top: -10px;
+        text-align: center;
+        align-items: center;
+      }
+      .nedavp {
+        display: flex;
+        flex-direction: row;
+        color: rgb(176, 171, 171);
+        font-size: 15px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .nedavp img {
+        width: 25px;
+        height: 25px;
+        margin-left: 10px;
+      }
+      .search1 {
+        width: 20px;
+        height: 20px;
+        margin-left: 10px;
+      }
+      .nedav {
+        display: flex;
+        flex-direction: row;
+        gap: 180px;
+        margin-top: 15px;
+        position: absolute;
+        top: 120px;
+      }
+      .singer {
+        display: flex;
+        flex-direction: column;
+        margin-top: -580px;
+        gap: 15px;
+        width: 300px;
+        height: 300px;
+        margin-top: 20px;
+        margin-left: 20px;
+        position: absolute;
+        top: 150px;
+      }
+      .ilhan,
+      .ernar,
+      .duman,
+      .kazybek {
+        display: flex;
+        flex-direction: row;
+      }
+      .ilhan1 img,
+      .kazybek1 img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .duman1 img,
+      .ernar1 img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .grey {
+        color: gray;
+      }
+      .white {
+        color: white;
+      }
+      .author {
+        display: flex;
+        flex-direction: column;
+        margin-left: 10px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .page {
+        width: 1200px;
+        height: 900px;
+        background-color: rgb(39, 38, 38, 0.5);
+        margin-top: -800px;
+        margin-left: 340px;
+        border-radius: 15px;
+        z-index: 22;
+        margin-top: 10px;
+        position: relative;
+        margin-top: -850px;
+        position: relative;
+      }
+      .vse {
+        width: 50px;
+        height: 20px;
+        border-radius: 20px;
+        background-color: white;
+        padding: 20px;
+      }
+      .music {
+        width: 80px;
+        height: 10px;
+        border-radius: 20px;
+        background-color: rgb(40, 39, 39, 0.5);
+        padding: 20px;
+        color: white;
+        border: none;
+      }
+      .buttons {
+        position: absolute;
+        top: 60px;
+        left: 20px;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+      }
+      .tolko {
+        color: rgb(190, 190, 190);
+        font-size: 15px;
+      }
+      .alto {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top:120px;
+        left:20px;
+        position: relative;
+      }
+      .alto span{
+        color:white;
+        margin-top:-10px;
+        font-size: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      }
+      .pokazatvse{
+        color:gray;
+        position: absolute;
+        top:0;
+        right:150px;
+      }
+      .photos{
+        display: flex;
+        flex-direction: row;
+        position: absolute;
+        top:200px;
+        left:20px;
+        gap:20px;
+      }
+      .photos2{
+        display: flex;
+        flex-direction: row;
+        position: absolute;
+        top:500px;
+        left:20px;
+        gap:20px;
+      }
+      .playlist1{
+        display: flex;
+        flex-direction: column;
+      }
+      .photo1 img{
+        width:150px;
+        height:150px;
+      }
+      .text1 p{
+color:gray;
+font-size: 15px;
+      }
+      .tvoimiksy strong{
+        color:white;
+      }
+      .tvoimiksy{
+        position: absolute;
+        top:450px;
+      }
+      
+      
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <img src="assets/spotify.png" alt="" class="spotify" /><img
+        src="assets/home.png"
+        alt=""
+        class="home"
+      />
+      <img src="assets/search-interface-symbol.png" alt="" class="search" />
+      <input
+        type="text"
+        placeholder="                 Что хочешь включить?"
+        class="input"
+      />
+      <img src="assets/folder.png" alt="" class="folder" />
+      <div class="rightm">
+        <button class="uznat">
+          <strong>Узнать больше о Premium</strong>
+        </button>
+        <div class="download">
+          <img
+            src="assets/download-circular-button.png"
+            alt=""
+            class="downloadi"
+          />
+          <p>Установить приложение</p>
+        </div>
+        <img src="assets/bell.png" alt="" class="bell" /><img
+          src="assets/group-of-men.png"
+          alt=""
+          class="group"
+        />
+        <div class="round">A</div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="mainl">
+        <div class="mediateka">
+          <h5>Моя медиатека</h5>
+          <img src="assets/plus.png" alt="" class="plus" />
+          <img src="assets/maximize.png" alt="" class="zoom" />
+        </div>
+        <div>
+          <button class="singers">Исполнители</button>
+        </div>
+        <div class="nedav">
+          <img
+            src="assets/search-interface-symbol.png"
+            alt=""
+            class="search1"
+          />
+          <div class="nedavp">
+            <span>Недавние</span><img src="assets/menu.png" alt="" />
+          </div>
+        </div>
+        <div class="singer">
+          <div class="ilhan">
+            <div class="ilhan1"><img src="assets/ilhan.jpg" alt="" /></div>
+            <div class="author">
+              <span class="white">ILHAN </span
+              ><span class="grey">Исполнитель</span>
+            </div>
+          </div>
+          <div class="duman">
+            <div class="duman1"><img src="assets/duman.jpeg" alt="" /></div>
+            <div class="author">
+              <span class="white">Duman </span
+              ><span class="grey">Исполнитель</span>
+            </div>
+          </div>
+          <div class="ernar">
+            <div class="ernar1">
+              <img src="assets/ernaramadyqqq.jpeg" alt="" />
+            </div>
+            <div class="author">
+              <span class="white">Ernar Amandyq </span
+              ><span class="grey">Исполнитель</span>
+            </div>
+          </div>
+          <div class="kazybek">
+            <div class="kazybek1">
+              <img src="assets/kuraiyshev.jpg" alt="" />
+            </div>
+            <div class="author">
+              <span class="white">Kazybek Kuraiysh </span
+              ><span class="grey">Исполнитель</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page">
+        <div class="buttons">
+          <button class="vse">Все</button>
+          <button class="music">Музыка</button>
+        </div>
+      <div class="alto">
+        <p class="tolko">Только для тебя,</p>
+        <span> Altynai</span>
+        <a href="#" class="pokazatvse">Показать все</a>
+      </div>
+      <div class="photos">
+        <div class="playlist1">
+          <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.30.54.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist2">
+           <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.31.19.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist3">
+           <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.32.13.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist4">
+           <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.56.01.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+      </div>
+      <div class="tvoimiksy"> <strong>твои лучшие миксы</strong></div>
+      <div class="photos2">
+        <div class="playlist1">
+          <div class="photo1"><img src="assets/ernaramadyqqq.jpeg" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist2">
+           <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.30.54.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist3">
+           <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.31.19.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist4">
+           <div class="photo1"><img src="assets/Снимок экрана 2025-09-24 в 12.32.13.png" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist5">
+           <div class="photo1"><img src="assets/kuraiyshev.jpg" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+        <div class="playlist6">
+           <div class="photo1"><img src="assets/ilhan.jpg" alt=""></div>
+          <div class="text1"><p>Исследуй скрытые<br> сокровища и...</p></div>
+        </div>
+      </div>
+    </div>
+   
+  </body>
+</html>
